@@ -1,51 +1,92 @@
-# EV Powertrain 3D Simulator
+# ⚡ EV Powertrain 3D Simulator
 
-An interactive Electric Vehicle (EV) Powertrain Simulator developed using Python and Streamlit. The project combines electrical engineering concepts with software development and 3D visualization.
+An interactive **Electric Vehicle (EV) Powertrain Simulator** developed using Python, Streamlit, and Three.js. This project combines Electrical and Electronics Engineering concepts with software development, simulation, and 3D visualization.
 
-## Project Overview
+The simulator demonstrates how electrical energy flows through an electric vehicle powertrain and explores how different operating conditions affect vehicle performance.
 
-The EV Powertrain 3D Simulator demonstrates how electrical energy flows through the major components of an electric vehicle and how different powertrain parameters affect vehicle performance.
+## 🚗 Project Overview
 
-It provides simplified mathematical models, interactive simulation controls, performance analysis, and a 3D electric vehicle visualization.
+The EV Powertrain 3D Simulator provides an interactive environment to explore the major components of an electric vehicle and understand their individual and integrated performance.
 
-## Features
+It includes simplified mathematical models, interactive simulation controls, performance analysis, regenerative braking analysis, drive-cycle simulation, and a 3D electric vehicle visualization.
+
+It helps engineers study EV performance, compare different operating conditions, and identify ways to improve efficiency without needing to build a physical electric vehicle.
+
+## ✨ Key Features
 
 - Interactive 3D electric vehicle visualization.
-- Battery state-of-charge calculations.
+- Normal vehicle view and installed powertrain cutaway view.
+- Interactive powertrain component selection.
+- Battery state-of-charge (SOC) calculations.
 - Electric motor power and efficiency calculations.
-- Inverter power conversion and loss calculations.
+- Inverter power conversion and loss analysis.
 - Drivetrain and wheel performance calculations.
 - Integrated EV powertrain simulation.
-- Vehicle performance analysis.
+- Vehicle acceleration and performance analysis.
 - Flat, uphill, and downhill road-condition comparisons.
 - Regenerative braking energy analysis.
 - Drive-cycle simulation.
-- CSV data export.
+- Performance graphs and data visualization.
+- CSV export of simulation results.
 
-## Technologies Used
+## 🖥️ Project Screenshots
 
-- Python
-- Streamlit
-- Pandas
-- Matplotlib
-- Three.js
-- HTML, CSS and JavaScript
+### Normal Electric Vehicle View
 
-## Project Structure
+![Normal Car View](screenshots/Normal_Car_View_1.png.png)
+
+### 3D Powertrain Cutaway
+
+![Powertrain Cutaway](screenshots/Powertrain_Cutaway_1.png.png)
+
+### Simulation Results
+
+![Simulation Results](screenshots/Simulation_Results.png.png)
+
+### Drive Cycle Analysis
+
+![Drive Cycle Results](screenshots/Drive_Cycle_Results.png.png)
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Python | Simulation logic and mathematical models |
+| Streamlit | Interactive application interface |
+| Pandas | Data handling and CSV export |
+| Matplotlib | Performance graphs |
+| Three.js | 3D vehicle visualization |
+| HTML, CSS and JavaScript | Interactive 3D viewer and interface |
+
+## ⚡ Powertrain Energy Flow
+
+**Normal Driving:**
+
+Battery → Inverter → Electric Motor → Gearbox → Wheels
+
+**Regenerative Braking:**
+
+Wheels → Gearbox → Electric Motor → Inverter → Battery
+
+The simulator demonstrates these energy-flow concepts through its powertrain visualization and simplified calculations.
+
+## 📁 Project Structure
 
 ```text
-EV_Powertrain_Simulator/
+EV-Powertrain-3D-Simulator/
 │
 ├── assets/
 │   └── electric_sedan.glb
 │
 ├── documentation/
+│   ├── 01_Project_Overview.md
+│   ├── 02_System_Architecture.md
+│   ├── 03_Testing_and_Results.md
+│   └── 04_User_Guide.md
 │
 ├── screenshots/
 │
 ├── tests/
-│
-├── old versions/
 │
 ├── powertrain_viewer.py
 ├── battery_model.py
@@ -64,21 +105,23 @@ EV_Powertrain_Simulator/
 └── .gitignore
 ```
 
-## Installation and Setup
+Additional Python scripts for analysis and experimentation are also included in the repository.
+
+## 🚀 Installation and Setup
 
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/dharanigupta29/EV-Powertrain-3D-Simulator.git
 ```
 
 ### 2. Navigate to the project folder
 
 ```bash
-cd EV_Powertrain_Simulator
+cd EV-Powertrain-3D-Simulator
 ```
 
-### 3. Install dependencies
+### 3. Install the required dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -90,39 +133,54 @@ pip install -r requirements.txt
 python -m streamlit run powertrain_viewer.py
 ```
 
-The application will open in your web browser.
+The application will open in your default web browser.
 
-## Powertrain Energy Flow
+**Note:** An internet connection is required for the browser-based 3D viewer to load its externally hosted Three.js modules.
 
-During normal driving:
+## 📊 Testing and Results
 
-Battery → Inverter → Electric Motor → Gearbox → Wheels
+The project includes separate test files for major simulation modules, including:
 
-During regenerative braking, energy flow is reversed towards the battery.
+- Battery model
+- Motor model
+- Inverter model
+- Drivetrain model
+- Vehicle dynamics
+- Drive-cycle simulation
+- Regenerative braking
+- Range estimation
 
-## Documentation
+The implemented models and integrated simulation features were tested using selected input scenarios.
 
-Detailed project information is available in the `documentation` folder:
+Refer to `documentation/03_Testing_and_Results.md` for example calculations and recorded results.
 
-- Project overview
-- System architecture
-- Testing and results
-- User guide
+## 📚 Documentation
 
-## Project Scope
+Detailed project documentation is available in the `documentation/` directory:
 
-This is an educational simulation project intended to demonstrate EV powertrain concepts and software-based performance analysis.
+1. Project Overview
+2. System Architecture
+3. Testing and Results
+4. User Guide
 
-The mathematical models use simplified assumptions and are not intended for vehicle control or safety-critical engineering applications.
+## 🎯 Project Scope and Limitations
 
-## Future Improvements
+This is an educational software simulation project designed to demonstrate EV powertrain concepts and software-based vehicle performance analysis.
 
-- More detailed battery and motor models.
+The mathematical models use simplified assumptions. The simulator is not intended for real vehicle control, battery management, or safety-critical engineering applications.
+
+## 🔮 Future Improvements
+
+- More detailed battery modelling.
+- Improved motor performance modelling.
 - Additional drive-cycle analysis.
-- Improved 3D visualization.
-- Expanded performance metrics.
-- More comprehensive model validation.
+- Expanded vehicle performance metrics.
+- Improved 3D visualization and component interaction.
+- More comprehensive validation against reference data.
 
-## Author
+## 👩‍💻 Author
 
-Developed as an Electrical and Electronics Engineering project combining electrical engineering concepts, Python programming, and interactive visualization.
+Developed as an Electrical and Electronics Engineering project combining electrical engineering fundamentals, Python programming, mathematical modelling, and interactive 3D visualization.
+
+**GitHub Repository:**  
+https://github.com/dharanigupta29/EV-Powertrain-3D-Simulator
