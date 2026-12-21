@@ -46,6 +46,11 @@ It helps engineers study EV performance, compare different operating conditions,
 ### Drive Cycle Analysis
 
 ![Drive Cycle Results](screenshots/Drive_Cycle_Results.png.png)
+## Project Demonstration
+
+Watch the complete demonstration of the EV Powertrain 3D Simulator:
+
+[▶ Watch EV Powertrain Demo](demo/EV_Powertrain_Demo.mp4)
 
 ## 🛠️ Technologies Used
 
