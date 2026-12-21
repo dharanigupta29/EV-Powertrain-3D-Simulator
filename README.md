@@ -50,8 +50,7 @@ It helps engineers study EV performance, compare different operating conditions,
 
 Watch the complete demonstration of the EV Powertrain 3D Simulator:
 
-[▶ Watch EV Powertrain Demo](demo/EV_Powertrain_Demo.mp4)
-
+[▶ Watch EV Powertrain Demo](DEMO/EV_Powertrain_Demo.mp4)
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
