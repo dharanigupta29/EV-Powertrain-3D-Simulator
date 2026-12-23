@@ -1,4 +1,9 @@
 # ⚡ EV Powertrain 3D Simulator
+## 🚀 Live Demo
+
+Try the interactive 3D EV Powertrain Simulator:
+
+[Launch EV Powertrain Simulator](https://ev-powertrain-3d-simulator-acvmf5yj7spxpxhmzc4uxc.streamlit.app/)
 
 An interactive **Electric Vehicle (EV) Powertrain Simulator** developed using Python, Streamlit, and Three.js. This project combines Electrical and Electronics Engineering concepts with software development, simulation, and 3D visualization.
 
